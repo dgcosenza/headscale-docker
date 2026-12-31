@@ -61,14 +61,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 51.6 MB, arm64: 50.6 MB` |
-| Last verified build (UTC) | `2026-12-30` |
-| Published multi-arch digest | `dgcosenza/headscale@sha256:242c6b48651dd8299de93cc2fc72c04de0aeb45f24dd836fa17b7dbdb38fde34` |
-| GHCR mirror | `ghcr.io/dgcosenza/headscale@sha256:242c6b48651dd8299de93cc2fc72c04de0aeb45f24dd836fa17b7dbdb38fde34` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/headscale@sha256:242c6b48651dd8299de93cc2fc72c04de0aeb45f24dd836fa17b7dbdb38fde34` |
+| Last verified build (UTC) | `2026-12-31` |
+| Published multi-arch digest | `dgcosenza/headscale@sha256:1c574830f1c6bdddba2ba3906f25316c798d64720b4afef84a4a62728d16ac05` |
+| GHCR mirror | `ghcr.io/dgcosenza/headscale@sha256:1c574830f1c6bdddba2ba3906f25316c798d64720b4afef84a4a62728d16ac05` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/headscale@sha256:1c574830f1c6bdddba2ba3906f25316c798d64720b4afef84a4a62728d16ac05` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (16 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (17 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-146838`, `CVE-2026-154739`, `CVE-2026-154740`, `CVE-2026-16742`, `CVE-2026-54369` (+6 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-146838`, `CVE-2026-154739`, `CVE-2026-154740`, `CVE-2026-159452`, `CVE-2026-16742` (+7 more in CI artifacts).
 <!-- versions:end -->
 
 ---
