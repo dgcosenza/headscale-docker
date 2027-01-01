@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Networking, DNS & VPN):** Open-source, self-hosted control server for Tailscale clients so you can run a private WireGuard mesh VPN without depending on Tailscale's hosted control plane.
+
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Headscale](https://github.com/juanfont/headscale), an open-source, self-hosted implementation of the Tailscale control server. Compiled natively from official Go source (`CGO_ENABLED=0`) into a flattened minimal runtime containing only `ca-certificates` and `tzdata`. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/headscale`](https://hub.docker.com/r/dgcosenza/headscale)
