@@ -61,10 +61,10 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 51.6 MB, arm64: 50.6 MB` |
-| Last verified build (UTC) | `2026-12-31` |
-| Published multi-arch digest | `dgcosenza/headscale@sha256:1c574830f1c6bdddba2ba3906f25316c798d64720b4afef84a4a62728d16ac05` |
-| GHCR mirror | `ghcr.io/dgcosenza/headscale@sha256:1c574830f1c6bdddba2ba3906f25316c798d64720b4afef84a4a62728d16ac05` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/headscale@sha256:1c574830f1c6bdddba2ba3906f25316c798d64720b4afef84a4a62728d16ac05` |
+| Last verified build (UTC) | `2027-01-01` |
+| Published multi-arch digest | `dgcosenza/headscale@sha256:6decbd8d40eaafb76f372a6cb0f482fcda50e9c3884f642095c7910340ca4edd` |
+| GHCR mirror | `ghcr.io/dgcosenza/headscale@sha256:6decbd8d40eaafb76f372a6cb0f482fcda50e9c3884f642095c7910340ca4edd` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/headscale@sha256:6decbd8d40eaafb76f372a6cb0f482fcda50e9c3884f642095c7910340ca4edd` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (17 upstream-unfixed) |
 

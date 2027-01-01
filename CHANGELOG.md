@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/headscale` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [0.29.9] - 2027-01-01
+
+### Automated Daily Build
+- Verified components: Headscale `0.29.9`, Go Toolchain `1.27.5`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (17 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/headscale@sha256:6decbd8d40eaafb76f372a6cb0f482fcda50e9c3884f642095c7910340ca4edd` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [0.29.9] - 2026-12-31
 
 ### Automated Daily Build
