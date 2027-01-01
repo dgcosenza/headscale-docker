@@ -1,1 +1,1 @@
-Hardened multi-arch Headscale Tailscale control server on Debian 13 (trixie-slim, 0 CVEs).
+Headscale self-hosted Tailscale control server for private mesh VPNs. Rootless Debian 13, 0 CVEs.
